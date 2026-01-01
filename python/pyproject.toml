@@ -1,5 +1,5 @@
 [project]
-name = "mc-mcts"
+name = "mcts"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"

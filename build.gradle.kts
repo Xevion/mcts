@@ -67,5 +67,5 @@ tasks.register<Exec>("demo") {
     group = "application"
     description = "Run the interactive MCTS demo (builds and launches with proper terminal)"
     dependsOn("installDist")
-    commandLine("./build/install/mc-mcts/bin/mc-mcts")
+    commandLine("./build/install/mcts/bin/mcts")
 }

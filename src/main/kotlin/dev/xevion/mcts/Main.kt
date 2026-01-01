@@ -169,7 +169,7 @@ fun runInteractive() = runBlocking {
     // Check if terminal is interactive
     if (!terminal.terminalInfo.interactive) {
         println("Error: Interactive mode requires a real terminal.")
-        println("Try running with: ./gradlew installDist && ./build/install/mc-mcts/bin/mc-mcts")
+        println("Try running with: ./gradlew installDist && ./build/install/mcts/bin/mcts")
         println("Or use simple mode: ./run simple")
         return@runBlocking
     }
