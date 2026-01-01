@@ -1,0 +1,10 @@
+#!/bin/bash
+# Interactive launcher for MCTS demo
+
+set -e
+
+# Build and install distribution
+./gradlew installDist --quiet
+
+# Run the installed binary (which has proper terminal support)
+exec ./build/install/mc-mcts/bin/mc-mcts "$@"
